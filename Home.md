@@ -1,4 +1,4 @@
-# Team3-Comp313_(Software Development Project2)_QuickLearning
+# Team3-Comp313_(Software Development Project2)_CoursewareHub
 ### Team Members:
 1. Sukhpreet Kaur Sekhon
 1. Jaskiran Kaur Deol
