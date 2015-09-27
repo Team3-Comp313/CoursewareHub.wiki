@@ -2,5 +2,5 @@ Nowadays, more and more students prefer to find learning materials online other 
 
 Yes, there is. Team 3 is planning to develop an application about searching learning materials - only learning materials. This is an Android app which provides all links for documentations, PDF books, websites, and videos, especially from YouTube. You do not have to filter, since all the links are about what you really want to find.
 
-On the other hand we also provide the opportunity for users to register and share their learning assets, so that others can also have the benefits of learning from the same content. 
+In addition to it, we also provide the opportunity for users to register and share their learning assets,so that others can also have benefit of it. Therefore, our application would be stronger and stronger.   
 
