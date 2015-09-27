@@ -1,1 +1,1 @@
-[System Architecture](https://drive.google.com/drive/folders/0B0ItRK_FSvBaOGFiLW00MktEZ00)
+[Click to navigate to system architecture document](https://drive.google.com/drive/folders/0B0ItRK_FSvBaOGFiLW00MktEZ00)
